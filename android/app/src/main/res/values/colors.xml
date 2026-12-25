@@ -1,0 +1,37 @@
+<resources>
+    <color name="surface_page">#F6F7F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_card_alt">#F8FAFC</color>
+    <color name="text_primary">#1F1F1F</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="border_normal">#E0E0E0</color>
+    <color name="accent">#1E88E5</color>
+    <color name="accent_soft">#E8F2FD</color>
+    <color name="success">#25855A</color>
+    <color name="danger">#C54848</color>
+    <color name="launcher_icon_background">#F6F7F9</color>
+
+    <color name="floating_bg_top">#DEF8FAFD</color>
+    <color name="floating_bg_bottom">#CCEBF1F8</color>
+    <color name="floating_border">#88CBD5E1</color>
+    <color name="floating_highlight">#AAFFFFFF</color>
+    <color name="floating_card_bg">#B3FFFFFF</color>
+    <color name="floating_card_border">#59CBD5E1</color>
+    <color name="floating_chip_bg">#8CFFFFFF</color>
+    <color name="floating_chip_border">#4D94A3B8</color>
+    <color name="floating_chip_active_bg">#D9E3F1FD</color>
+    <color name="floating_chip_active_border">#991E88E5</color>
+    <color name="floating_btn_bg">#B8FFFFFF</color>
+    <color name="floating_btn_border">#66CBD5E1</color>
+    <color name="floating_action_bg">#D9E5F2FD</color>
+    <color name="floating_action_border">#661E88E5</color>
+    <color name="floating_pill_bg_top">#E3FAFCFF</color>
+    <color name="floating_pill_bg_bottom">#D1EBF2FA</color>
+    <color name="floating_text_primary">#181C22</color>
+    <color name="floating_text_secondary">#596574</color>
+    <color name="floating_text_hint">#7B8794</color>
+    <color name="floating_accent">#1976D2</color>
+    <color name="floating_success">#1E7E53</color>
+    <color name="floating_noise_tint">#0A000000</color>
+</resources>

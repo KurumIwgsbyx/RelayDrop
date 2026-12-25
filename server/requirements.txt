@@ -1,0 +1,3 @@
+# Optional: enables JPEG thumbnail generation for uploaded images.
+# The server runs with the Python standard library alone if Pillow is not installed.
+Pillow>=10.0.0

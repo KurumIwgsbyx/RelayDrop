@@ -1,0 +1,54 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+*.user
+*.suo
+
+# Python (server)
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+*.log
+*.bak
+*.bak-*
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.cxx/
+android/*.apk
+android/*.aab
+android/*.jks
+android/*.keystore
+
+# Windows / .NET
+windows/bin/
+windows/obj/
+windows/cache/
+windows/mirror/
+windows/logs/
+windows/config.json
+windows/tests/bin/
+windows/tests/obj/
+windows/tests/cache/
+windows/tests/mirror/
+windows/tests/logs/
+windows/tests/config.json
+windows/tests/*.exe
+windows/tests/*.dll
+windows/tests/*.pdb
+windows/tests/*.deps.json
+windows/tests/*.runtimeconfig.json

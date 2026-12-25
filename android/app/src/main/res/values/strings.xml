@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RelayDrop</string>
+    <string name="shortcut_floating_panel_short">悬浮面板</string>
+    <string name="shortcut_floating_panel_long">RelayDrop 悬浮面板</string>
+    <string name="accessibility_paste_label">RelayDrop 无障碍辅助</string>
+    <string name="accessibility_paste_description">用于提升悬浮面板层级以接收系统智能拖放，并在长按文字条目时尝试自动粘贴到当前输入框。不后台采集任何屏幕内容。</string>
+</resources>
