@@ -3,12 +3,10 @@
 **拖入即传，拖出即用** —— 轻量化局域网跨设备文本 / 图片 / 文件中转站，包含 **Python 服务端**、**Windows 桌面端（WPF）** 与 **Android 客户端（Kotlin）**。
 
 <p align="center">
-  <a href="./Assets/demo-3way.mp4">
-    <img src="./Assets/demo-3way-preview.jpg" alt="RelayDrop 三端同屏实时传输演示" width="100%" />
-  </a>
-  <br />
-  <sub>▲ <b>三端同屏实时同步演示</b>（左：发送端手机 · 中：接收端手机 · 右：接收端 Windows）— <a href="./Assets/demo-3way.mp4">▶ 点击观看完整视频 (26.8s)</a></sub>
+  <sub>▲ <b>三端同屏实时同步演示</b>（左：发送端手机 · 中：接收端手机 · 右：接收端 Windows）— 点击下方播放器直接观看</sub>
 </p>
+
+https://github.com/user-attachments/assets/7dc40008-99c7-4c93-a846-af32f08b32a1
 
 ---
 
@@ -26,11 +24,15 @@
 
 ### 1. 演示视频
 
-| 场景 | 内容说明 | 视频 |
-| --- | --- | :---: |
-| **三端实时同步** | 一键贴传文本、悬浮窗双区拖放（左侧本机暂存 / 右侧上传中转站）、手机与 Windows 毫秒级同步到达及原生 Toast 通知 | [▶ 观看 demo-3way.mp4](./Assets/demo-3way.mp4) |
-| **Windows 完整工作流** | 资源管理器拖拽至悬浮胶囊上传 → 右键胶囊呼出剪贴板历史 → 打开置顶大面板 → 直接把图片拖入微信发送 | [▶ 观看 demo-windows-workflow.mp4](./Assets/demo-windows-workflow.mp4) |
-| **Android 悬浮窗跨 App 拖出** | 在 QQ / 微信聊天界面上方直接唤出悬浮面板，将文本、图片、文件拖拽进聊天框秒发 | [▶ 观看 demo-android-drag.mp4](./Assets/demo-android-drag.mp4) |
+- **三端实时同步**（见页面顶部播放器）：一键贴传文本、悬浮窗双区拖放（左侧本机暂存 / 右侧上传中转站）、手机与 Windows 毫秒级同步到达及原生 Toast 通知（[本地源文件](./Assets/demo-3way.mp4)）。
+
+**Windows 完整工作流**：资源管理器拖拽至悬浮胶囊上传 → 右键胶囊呼出剪贴板历史 → 打开置顶大面板 → 直接把图片拖入微信发送。
+
+https://github.com/user-attachments/assets/5a5f364c-cfa9-480c-87ab-89245a7dc14e
+
+**Android 悬浮窗跨 App 拖出**：在 QQ / 微信聊天界面上方直接唤出悬浮面板，将文本、图片、文件拖拽进聊天框秒发。
+
+https://github.com/user-attachments/assets/e8575402-a90c-45ee-ad45-3afe1cc8f85d
 
 ### 2. 界面预览
 
@@ -187,6 +189,6 @@ cd android
 
 ## 版权声明
 
-Copyright (c) 2026 Author of RelayDrop. **All Rights Reserved.**
+Copyright (c) 2026 Kurumiwgsbyx. **All Rights Reserved.**
 
 本仓库仅用于个人项目作品展示与技术交流，**未授予任何开源许可**。未经作者书面许可，禁止任何形式的复制、修改、分发、二次衍生或商业使用（详见 [LICENSE](LICENSE)）。
